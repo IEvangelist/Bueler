@@ -1218,6 +1218,48 @@
           "upper_ns": 48.941
         }
       }
+    },
+    {
+      "timestamp": "2026-12-07T06:26:29Z",
+      "commit": "4ffe2bca948236bddc731cde7a1689b5a008de09",
+      "commit_short": "4ffe2bc",
+      "results": {
+        "effect/run": {
+          "median_ns": 36.286,
+          "lower_ns": 36.217,
+          "upper_ns": 36.401
+        },
+        "signal/create": {
+          "median_ns": 31.51,
+          "lower_ns": 31.138,
+          "upper_ns": 31.777
+        },
+        "signal/read": {
+          "median_ns": 4.078,
+          "lower_ns": 4.03,
+          "upper_ns": 4.137
+        },
+        "signal/write": {
+          "median_ns": 8.289,
+          "lower_ns": 8.204,
+          "upper_ns": 8.397
+        },
+        "batch/coalesce": {
+          "median_ns": 178.918,
+          "lower_ns": 178.748,
+          "upper_ns": 179.222
+        },
+        "watch/trigger": {
+          "median_ns": 49.103,
+          "lower_ns": 49.031,
+          "upper_ns": 49.188
+        },
+        "memo/recompute": {
+          "median_ns": 48.098,
+          "lower_ns": 47.466,
+          "upper_ns": 48.574
+        }
+      }
     }
   ]
 }
